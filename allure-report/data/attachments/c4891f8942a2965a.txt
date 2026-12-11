@@ -1,0 +1,4 @@
+2026-04-05 00:47:37,760 - INFO - ===== Starting TC3: Validate Login Fields =====
+2026-04-05 00:47:38,438 - INFO - Checking if username field is visible
+2026-04-05 00:47:39,047 - INFO - Checking if password field is visible
+2026-04-05 00:47:39,102 - INFO - Login fields are visible and enabled

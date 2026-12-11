@@ -1,0 +1,14 @@
+[32mINFO    [0m TestLogger:test_admin.py:13 ===== TEST STARTED =====
+[32mINFO    [0m TestLogger:pim_page.py:16 Navigating to PIM
+[32mINFO    [0m TestLogger:pim_page.py:23 Clicking Add Employee
+[32mINFO    [0m TestLogger:pim_page.py:30 Entering employee details
+[32mINFO    [0m TestLogger:pim_page.py:45 Saving employee
+[32mINFO    [0m TestLogger:pim_page.py:50 Waiting for Personal Details page
+[32mINFO    [0m TestLogger:admin_page.py:79 Clicking Add button
+[32mINFO    [0m TestLogger:admin_page.py:86 Entering new username
+[32mINFO    [0m TestLogger:admin_page.py:93 Entering password
+[32mINFO    [0m TestLogger:admin_page.py:98 Entering confirm password
+[32mINFO    [0m TestLogger:admin_page.py:148 Selecting user role
+[32mINFO    [0m TestLogger:admin_page.py:178 Selecting user status
+[32mINFO    [0m TestLogger:test_admin.py:57 Clicked Save - waiting for user creation
+[32mINFO    [0m TestLogger:test_admin.py:90 New user created and login successful

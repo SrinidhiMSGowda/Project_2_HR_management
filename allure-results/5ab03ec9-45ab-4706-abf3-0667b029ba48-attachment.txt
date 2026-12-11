@@ -1,0 +1,4 @@
+2026-04-05 00:46:39,609 - INFO - ===== TEST STARTED =====
+2026-04-05 00:46:43,316 - INFO - Navigated to Admin page successfully
+2026-04-05 00:46:43,316 - INFO - Entering new username
+2026-04-05 00:46:44,093 - INFO - Clicked on Search button successfully

@@ -1,0 +1,10 @@
+2026-04-05 00:46:55,706 - INFO - ===== Starting TC7: Forgot Password Test =====
+2026-04-05 00:46:56,939 - INFO - Clicking on Forgot Password link
+2026-04-05 00:46:56,940 - INFO - Waiting for Forgot Password link to be clickable
+2026-04-05 00:46:57,494 - INFO - Clicked on Forgot Password link successfully
+2026-04-05 00:46:58,019 - INFO - Entering username for reset
+2026-04-05 00:46:58,020 - INFO - Entering username: veeru
+2026-04-05 00:46:58,207 - INFO - Clicking Reset Password button
+2026-04-05 00:46:58,208 - INFO - Clicking Reset Password button
+2026-04-05 00:46:59,658 - INFO - Confirmation message: Reset Password link sent successfully
+2026-04-05 00:46:59,668 - INFO - ===== TC7 Passed: Forgot Password flow successful =====

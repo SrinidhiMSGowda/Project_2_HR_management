@@ -1,0 +1,18 @@
+2026-04-05 00:47:49,274 - INFO - ===== Starting TC4: Validate Menu Items =====
+2026-04-05 00:47:50,797 - INFO - Checking visibility of menu
+2026-04-05 00:47:52,339 - INFO - Checking clickability of menu
+2026-04-05 00:47:52,389 - INFO - Checking visibility of menu
+2026-04-05 00:47:52,422 - INFO - Checking clickability of menu
+2026-04-05 00:47:52,464 - INFO - Checking visibility of menu
+2026-04-05 00:47:52,502 - INFO - Checking clickability of menu
+2026-04-05 00:47:52,546 - INFO - Checking visibility of menu
+2026-04-05 00:47:52,619 - INFO - Checking clickability of menu
+2026-04-05 00:47:52,659 - INFO - Checking visibility of menu
+2026-04-05 00:47:52,799 - INFO - Checking clickability of menu
+2026-04-05 00:47:52,915 - INFO - Checking visibility of menu
+2026-04-05 00:47:52,949 - INFO - Checking clickability of menu
+2026-04-05 00:47:52,990 - INFO - Checking visibility of menu
+2026-04-05 00:47:53,024 - INFO - Checking clickability of menu
+2026-04-05 00:47:53,097 - INFO - Checking visibility of menu
+2026-04-05 00:47:53,131 - INFO - Checking clickability of menu
+2026-04-05 00:47:53,173 - INFO - All menu items are visible and clickable

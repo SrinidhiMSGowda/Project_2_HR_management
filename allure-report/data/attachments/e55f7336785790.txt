@@ -1,0 +1,10 @@
+[32mINFO    [0m TestLogger:test_forgot_password.py:22 ===== Starting TC7: Forgot Password Test =====
+[32mINFO    [0m TestLogger:test_forgot_password.py:37 Clicking on Forgot Password link
+[32mINFO    [0m TestLogger:forgot_password_page.py:37 Waiting for Forgot Password link to be clickable
+[32mINFO    [0m TestLogger:forgot_password_page.py:52 Clicked on Forgot Password link successfully
+[32mINFO    [0m TestLogger:test_forgot_password.py:46 Entering username for reset
+[32mINFO    [0m TestLogger:forgot_password_page.py:57 Entering username: veeru
+[32mINFO    [0m TestLogger:test_forgot_password.py:50 Clicking Reset Password button
+[32mINFO    [0m TestLogger:forgot_password_page.py:70 Clicking Reset Password button
+[32mINFO    [0m TestLogger:test_forgot_password.py:62 Confirmation message: Reset Password link sent successfully
+[32mINFO    [0m TestLogger:test_forgot_password.py:74 ===== TC7 Passed: Forgot Password flow successful =====

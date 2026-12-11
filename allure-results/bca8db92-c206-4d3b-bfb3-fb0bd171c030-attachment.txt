@@ -1,0 +1,7 @@
+2026-04-05 00:48:08,361 - INFO - ===== TC8: Validating menu -> Personal Details =====
+2026-04-05 00:48:14,869 - INFO - Clicking My Info menu
+2026-04-05 00:48:16,908 - INFO - Available submenus: ['Personal Details', 'Contact Details', 'Emergency Contacts', 'Dependents', 'Immigration', 'Job', 'Salary', 'Report-to', 'Qualifications', 'Memberships']
+2026-04-05 00:48:16,909 - INFO - Clicking submenu: Personal Details
+2026-04-05 00:48:17,689 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7
+2026-04-05 00:48:18,245 - INFO - Page header: PIM
+2026-04-05 00:48:18,245 - INFO - ===== TC8 Passed for Personal Details =====

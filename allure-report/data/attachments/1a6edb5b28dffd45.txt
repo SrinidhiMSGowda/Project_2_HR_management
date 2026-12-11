@@ -1,0 +1,7 @@
+2026-04-05 00:50:52,561 - INFO - ===== TC8: Validating menu -> Memberships =====
+2026-04-05 00:50:56,124 - INFO - Clicking My Info menu
+2026-04-05 00:50:58,351 - INFO - Available submenus: ['Personal Details', 'Contact Details', 'Emergency Contacts', 'Dependents', 'Immigration', 'Job', 'Salary', 'Report-to', 'Qualifications', 'Memberships']
+2026-04-05 00:50:58,351 - INFO - Clicking submenu: Memberships
+2026-04-05 00:50:59,200 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewMemberships/empNumber/7
+2026-04-05 00:50:59,764 - INFO - Page header: PIM
+2026-04-05 00:50:59,765 - INFO - ===== TC8 Passed for Memberships =====

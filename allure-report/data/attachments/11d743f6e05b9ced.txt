@@ -1,0 +1,4 @@
+[32mINFO    [0m TestLogger:test_login.py:69 ===== Starting TC3: Validate Login Fields =====
+[32mINFO    [0m TestLogger:login_page.py:48 Checking if username field is visible
+[32mINFO    [0m TestLogger:login_page.py:61 Checking if password field is visible
+[32mINFO    [0m TestLogger:test_login.py:91 Login fields are visible and enabled

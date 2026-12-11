@@ -1,0 +1,4 @@
+[32mINFO    [0m TestLogger:test_home.py:8 ===== Starting TC2: Verify Home Page Accessibility =====
+[32mINFO    [0m TestLogger:home_page.py:11 Opening home page URL
+[32mINFO    [0m TestLogger:test_home.py:18 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+[32mINFO    [0m TestLogger:test_home.py:23 Home page loaded successfully

@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title id="head-title">report.html</title>
+      <link href="assets\style.css" rel="stylesheet" type="text/css"/>
+  </head>
+  <body>
+    <h1 id="title">report.html</h1>
+    <p>Report generated on 05-Apr-2026 at 00:30:58 by <a href="https://pypi.python.org/pypi/pytest-html">pytest-html</a>
+        v4.1.1</p>
+    <div id="environment-header">
+      <h2>Environment</h2>
+    </div>
+    <table id="environment"></table>
+    <!-- TEMPLATES -->
+      <template id="template_environment_row">
+      <tr>
+        <td></td>
+        <td></td>
+      </tr>
+    </template>
+    <template id="template_results-table__body--empty">
+      <tbody class="results-table-row">
+        <tr id="not-found-message">
+          <td colspan="4">No results found. Check the filters.</th>
+        </tr>
+    </template>
+    <template id="template_results-table__tbody">
+      <tbody class="results-table-row">
+        <tr class="collapsible">
+        </tr>
+        <tr class="extras-row">
+          <td class="extra" colspan="4">
+            <div class="extraHTML"></div>
+            <div class="media">
+              <div class="media-container">
+                  <div class="media-container__nav--left"><</div>
+                  <div class="media-container__viewport">
+                    <img src="" />
+                    <video controls>
+                      <source src="" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="media-container__nav--right">></div>
+                </div>
+                <div class="media__name"></div>
+                <div class="media__counter"></div>
+            </div>
+            <div class="logwrapper">
+              <div class="logexpander"></div>
+              <div class="log"></div>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </template>
+    <!-- END TEMPLATES -->
+    <div class="summary">
+      <div class="summary__data">
+        <h2>Summary</h2>
+        <div class="additional-summary prefix">
+        </div>
+        <p class="run-count">17 tests took 00:04:32.</p>
+        <p class="filter">(Un)check the boxes to filter the results.</p>
+        <div class="summary__reload">
+          <div class="summary__reload__button hidden" onclick="location.reload()">
+            <div>There are still tests running. <br />Reload this page to get the latest results!</div>
+          </div>
+        </div>
+        <div class="summary__spacer"></div>
+        <div class="controls">
+          <div class="filters">
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="failed" disabled/>
+            <span class="failed">0 Failed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="passed" />
+            <span class="passed">17 Passed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="skipped" disabled/>
+            <span class="skipped">0 Skipped,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xfailed" disabled/>
+            <span class="xfailed">0 Expected failures,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xpassed" disabled/>
+            <span class="xpassed">0 Unexpected passes,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="error" disabled/>
+            <span class="error">0 Errors,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="rerun" disabled/>
+            <span class="rerun">0 Reruns</span>
+          </div>
+          <div class="collapse">
+            <button id="show_all_details">Show all details</button>&nbsp;/&nbsp;<button id="hide_all_details">Hide all details</button>
+          </div>
+        </div>
+      </div>
+      <div class="additional-summary summary">
+      </div>
+      <div class="additional-summary postfix">
+      </div>
+    </div>
+    <table id="results-table">
+      <thead id="results-table-head">
+        <tr>
+          <th class="sortable" data-column-type="result">Result</th>
+          <th class="sortable" data-column-type="testId">Test</th>
+          <th class="sortable" data-column-type="duration">Duration</th>
+          <th>Links</th>
+        </tr>
+      </thead>
+    </table>
+  </body>
+  <footer>
+    <div id="data-container" data-jsonblob="{&#34;environment&#34;: {&#34;Python&#34;: &#34;3.13.5&#34;, &#34;Platform&#34;: &#34;Windows-11-10.0.26200-SP0&#34;, &#34;Packages&#34;: {&#34;pytest&#34;: &#34;8.4.2&#34;, &#34;pluggy&#34;: &#34;1.6.0&#34;}, &#34;Plugins&#34;: {&#34;allure-pytest&#34;: &#34;2.15.3&#34;, &#34;base-url&#34;: &#34;2.1.0&#34;, &#34;html&#34;: &#34;4.1.1&#34;, &#34;metadata&#34;: &#34;3.1.1&#34;, &#34;ordering&#34;: &#34;0.6&#34;, &#34;playwright&#34;: &#34;0.7.2&#34;}, &#34;Base URL&#34;: &#34;&#34;}, &#34;tests&#34;: {&#34;tests/test_admin.py::test_create_user_and_login&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_admin.py::test_create_user_and_login&#34;, &#34;duration&#34;: &#34;00:00:28&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_admin.py::test_create_user_and_login&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:28&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stdout call -----------------------------\nCurrent URL after save: https://opensource-demo.orangehrmlive.com/web/index.php/admin/saveSystemUser\n\n----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:26:32,562 - INFO - ===== TEST STARTED =====\n2026-04-05 00:26:33,836 - INFO - Navigating to PIM\n2026-04-05 00:26:36,337 - INFO - Clicking Add Employee\n2026-04-05 00:26:37,334 - INFO - Entering employee details\n2026-04-05 00:26:38,124 - INFO - Saving employee\n2026-04-05 00:26:38,191 - INFO - Waiting for Personal Details page\n2026-04-05 00:26:44,149 - INFO - Clicking Add button\n2026-04-05 00:26:44,681 - INFO - Entering new username\n2026-04-05 00:26:45,284 - INFO - Entering password\n2026-04-05 00:26:45,376 - INFO - Entering confirm password\n2026-04-05 00:26:45,459 - INFO - Selecting user role\n2026-04-05 00:26:47,365 - INFO - Selecting user status\n2026-04-05 00:26:47,585 - INFO - Clicked Save - waiting for user creation\n2026-04-05 00:26:52,134 - INFO - New user created and login successful\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_admin.py:13 ===== TEST STARTED =====\nINFO     TestLogger:pim_page.py:16 Navigating to PIM\nINFO     TestLogger:pim_page.py:23 Clicking Add Employee\nINFO     TestLogger:pim_page.py:30 Entering employee details\nINFO     TestLogger:pim_page.py:45 Saving employee\nINFO     TestLogger:pim_page.py:50 Waiting for Personal Details page\nINFO     TestLogger:admin_page.py:79 Clicking Add button\nINFO     TestLogger:admin_page.py:86 Entering new username\nINFO     TestLogger:admin_page.py:93 Entering password\nINFO     TestLogger:admin_page.py:98 Entering confirm password\nINFO     TestLogger:admin_page.py:148 Selecting user role\nINFO     TestLogger:admin_page.py:178 Selecting user status\nINFO     TestLogger:test_admin.py:57 Clicked Save - waiting for user creation\nINFO     TestLogger:test_admin.py:90 New user created and login successful\n\n&#34;}], &#34;tests/test_admin.py::test_validate_user_in_list&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_admin.py::test_validate_user_in_list&#34;, &#34;duration&#34;: &#34;00:00:16&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_admin.py::test_validate_user_in_list&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:16&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:27:02,777 - INFO - ===== TEST STARTED =====\n2026-04-05 00:27:06,421 - INFO - Navigated to Admin page successfully\n2026-04-05 00:27:06,422 - INFO - Entering new username\n2026-04-05 00:27:07,182 - INFO - Clicked on Search button successfully\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_admin.py:97 ===== TEST STARTED =====\nINFO     TestLogger:dashboard_page.py:109 Navigated to Admin page successfully\nINFO     TestLogger:admin_page.py:86 Entering new username\nINFO     TestLogger:admin_page.py:226 Clicked on Search button successfully\n\n&#34;}], &#34;tests/test_forgot_password.py::test_forgot_password&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_forgot_password.py::test_forgot_password&#34;, &#34;duration&#34;: &#34;00:00:13&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_forgot_password.py::test_forgot_password&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:13&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:27:17,650 - INFO - ===== Starting TC7: Forgot Password Test =====\n2026-04-05 00:27:18,806 - INFO - Clicking on Forgot Password link\n2026-04-05 00:27:18,806 - INFO - Waiting for Forgot Password link to be clickable\n2026-04-05 00:27:19,267 - INFO - Clicked on Forgot Password link successfully\n2026-04-05 00:27:19,785 - INFO - Entering username for reset\n2026-04-05 00:27:19,785 - INFO - Entering username: veeru\n2026-04-05 00:27:19,900 - INFO - Clicking Reset Password button\n2026-04-05 00:27:19,900 - INFO - Clicking Reset Password button\n2026-04-05 00:27:21,206 - INFO - Confirmation message: Reset Password link sent successfully\n2026-04-05 00:27:21,213 - INFO - ===== TC7 Passed: Forgot Password flow successful =====\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_forgot_password.py:22 ===== Starting TC7: Forgot Password Test =====\nINFO     TestLogger:test_forgot_password.py:37 Clicking on Forgot Password link\nINFO     TestLogger:forgot_password_page.py:37 Waiting for Forgot Password link to be clickable\nINFO     TestLogger:forgot_password_page.py:52 Clicked on Forgot Password link successfully\nINFO     TestLogger:test_forgot_password.py:46 Entering username for reset\nINFO     TestLogger:forgot_password_page.py:57 Entering username: veeru\nINFO     TestLogger:test_forgot_password.py:50 Clicking Reset Password button\nINFO     TestLogger:forgot_password_page.py:70 Clicking Reset Password button\nINFO     TestLogger:test_forgot_password.py:62 Confirmation message: Reset Password link sent successfully\nINFO     TestLogger:test_forgot_password.py:74 ===== TC7 Passed: Forgot Password flow successful =====\n\n&#34;}], &#34;tests/test_home.py::test_home_page_access&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_home.py::test_home_page_access&#34;, &#34;duration&#34;: &#34;00:00:11&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_home.py::test_home_page_access&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:11&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:27:31,950 - INFO - ===== Starting TC2: Verify Home Page Accessibility =====\n2026-04-05 00:27:31,953 - INFO - Opening home page URL\n2026-04-05 00:27:32,585 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\n2026-04-05 00:27:32,590 - INFO - Home page loaded successfully\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_home.py:8 ===== Starting TC2: Verify Home Page Accessibility =====\nINFO     TestLogger:home_page.py:11 Opening home page URL\nINFO     TestLogger:test_home.py:18 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\nINFO     TestLogger:test_home.py:23 Home page loaded successfully\n\n&#34;}], &#34;tests/test_login.py::test_login_multiple_data&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_login.py::test_login_multiple_data&#34;, &#34;duration&#34;: &#34;00:00:15&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_login.py::test_login_multiple_data&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:15&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stdout call -----------------------------\nCurrent URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index\nCurrent URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\nCurrent URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\n\n----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:27:40,803 - INFO - ===== Starting TC1: Login with multiple credentials =====\n2026-04-05 00:27:40,812 - INFO - Testing with Username: Admin | Password: admin123\n2026-04-05 00:27:42,625 - INFO - Valid login \u2192 Dashboard loaded successfully\n2026-04-05 00:27:45,202 - INFO - Testing with Username: wrong_user | Password: wrong123\n2026-04-05 00:27:46,083 - INFO - Invalid login \u2192 Stayed on login page\n2026-04-05 00:27:46,083 - INFO - Testing with Username: admin@guvi.in | Password: wrongpass\n2026-04-05 00:27:47,496 - INFO - Invalid login \u2192 Stayed on login page\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_login.py:11 ===== Starting TC1: Login with multiple credentials =====\nINFO     TestLogger:test_login.py:25 Testing with Username: Admin | Password: admin123\nINFO     TestLogger:test_login.py:48 Valid login \u2192 Dashboard loaded successfully\nINFO     TestLogger:test_login.py:25 Testing with Username: wrong_user | Password: wrong123\nINFO     TestLogger:test_login.py:58 Invalid login \u2192 Stayed on login page\nINFO     TestLogger:test_login.py:25 Testing with Username: admin@guvi.in | Password: wrongpass\nINFO     TestLogger:test_login.py:58 Invalid login \u2192 Stayed on login page\n\n&#34;}], &#34;tests/test_login.py::test_login_fields_visibility&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_login.py::test_login_fields_visibility&#34;, &#34;duration&#34;: &#34;00:00:10&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_login.py::test_login_fields_visibility&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:10&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:27:56,467 - INFO - ===== Starting TC3: Validate Login Fields =====\n2026-04-05 00:27:57,084 - INFO - Checking if username field is visible\n2026-04-05 00:27:57,652 - INFO - Checking if password field is visible\n2026-04-05 00:27:57,685 - INFO - Login fields are visible and enabled\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_login.py:69 ===== Starting TC3: Validate Login Fields =====\nINFO     TestLogger:login_page.py:48 Checking if username field is visible\nINFO     TestLogger:login_page.py:61 Checking if password field is visible\nINFO     TestLogger:test_login.py:91 Login fields are visible and enabled\n\n&#34;}], &#34;tests/test_menu.py::test_menu_visibility_and_clickability&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_menu.py::test_menu_visibility_and_clickability&#34;, &#34;duration&#34;: &#34;00:00:12&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_menu.py::test_menu_visibility_and_clickability&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:12&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:28:06,079 - INFO - ===== Starting TC4: Validate Menu Items =====\n2026-04-05 00:28:07,431 - INFO - Checking visibility of menu\n2026-04-05 00:28:08,902 - INFO - Checking clickability of menu\n2026-04-05 00:28:08,940 - INFO - Checking visibility of menu\n2026-04-05 00:28:08,973 - INFO - Checking clickability of menu\n2026-04-05 00:28:09,010 - INFO - Checking visibility of menu\n2026-04-05 00:28:09,045 - INFO - Checking clickability of menu\n2026-04-05 00:28:09,083 - INFO - Checking visibility of menu\n2026-04-05 00:28:09,121 - INFO - Checking clickability of menu\n2026-04-05 00:28:09,149 - INFO - Checking visibility of menu\n2026-04-05 00:28:09,254 - INFO - Checking clickability of menu\n2026-04-05 00:28:09,288 - INFO - Checking visibility of menu\n2026-04-05 00:28:09,339 - INFO - Checking clickability of menu\n2026-04-05 00:28:09,385 - INFO - Checking visibility of menu\n2026-04-05 00:28:09,417 - INFO - Checking clickability of menu\n2026-04-05 00:28:09,473 - INFO - Checking visibility of menu\n2026-04-05 00:28:09,500 - INFO - Checking clickability of menu\n2026-04-05 00:28:09,531 - INFO - All menu items are visible and clickable\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_menu.py:15 ===== Starting TC4: Validate Menu Items =====\nINFO     TestLogger:dashboard_page.py:123 Checking visibility of menu\nINFO     TestLogger:dashboard_page.py:136 Checking clickability of menu\nINFO     TestLogger:dashboard_page.py:123 Checking visibility of menu\nINFO     TestLogger:dashboard_page.py:136 Checking clickability of menu\nINFO     TestLogger:dashboard_page.py:123 Checking visibility of menu\nINFO     TestLogger:dashboard_page.py:136 Checking clickability of menu\nINFO     TestLogger:dashboard_page.py:123 Checking visibility of menu\nINFO     TestLogger:dashboard_page.py:136 Checking clickability of menu\nINFO     TestLogger:dashboard_page.py:123 Checking visibility of menu\nINFO     TestLogger:dashboard_page.py:136 Checking clickability of menu\nINFO     TestLogger:dashboard_page.py:123 Checking visibility of menu\nINFO     TestLogger:dashboard_page.py:136 Checking clickability of menu\nINFO     TestLogger:dashboard_page.py:123 Checking visibility of menu\nINFO     TestLogger:dashboard_page.py:136 Checking clickability of menu\nINFO     TestLogger:dashboard_page.py:123 Checking visibility of menu\nINFO     TestLogger:dashboard_page.py:136 Checking clickability of menu\nINFO     TestLogger:test_menu.py:70 All menu items are visible and clickable\n\n&#34;}], &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Personal Details-viewPersonalDetails]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Personal Details-viewPersonalDetails]&#34;, &#34;duration&#34;: &#34;00:00:16&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Personal Details-viewPersonalDetails]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:16&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:28:17,959 - INFO - ===== TC8: Validating menu -&amp;gt; Personal Details =====\n2026-04-05 00:28:21,504 - INFO - Clicking My Info menu\n2026-04-05 00:28:24,311 - INFO - Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\n2026-04-05 00:28:24,312 - INFO - Clicking submenu: Personal Details\n2026-04-05 00:28:24,963 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7\n2026-04-05 00:28:25,500 - INFO - Page header: PIM\n2026-04-05 00:28:25,501 - INFO - ===== TC8 Passed for Personal Details =====\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_my_info_page.py:36 ===== TC8: Validating menu -&amp;gt; Personal Details =====\nINFO     TestLogger:test_my_info_page.py:61 Clicking My Info menu\nINFO     TestLogger:test_my_info_page.py:74 Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\nINFO     TestLogger:test_my_info_page.py:82 Clicking submenu: Personal Details\nINFO     TestLogger:test_my_info_page.py:97 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7\nINFO     TestLogger:test_my_info_page.py:107 Page header: PIM\nINFO     TestLogger:test_my_info_page.py:112 ===== TC8 Passed for Personal Details =====\n\n&#34;}], &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Contact Details-contactDetails]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Contact Details-contactDetails]&#34;, &#34;duration&#34;: &#34;00:00:14&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Contact Details-contactDetails]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:14&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:28:33,838 - INFO - ===== TC8: Validating menu -&amp;gt; Contact Details =====\n2026-04-05 00:28:36,791 - INFO - Clicking My Info menu\n2026-04-05 00:28:38,538 - INFO - Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\n2026-04-05 00:28:38,539 - INFO - Clicking submenu: Contact Details\n2026-04-05 00:28:39,243 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/contactDetails/empNumber/7\n2026-04-05 00:28:39,777 - INFO - Page header: PIM\n2026-04-05 00:28:39,777 - INFO - ===== TC8 Passed for Contact Details =====\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_my_info_page.py:36 ===== TC8: Validating menu -&amp;gt; Contact Details =====\nINFO     TestLogger:test_my_info_page.py:61 Clicking My Info menu\nINFO     TestLogger:test_my_info_page.py:74 Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\nINFO     TestLogger:test_my_info_page.py:82 Clicking submenu: Contact Details\nINFO     TestLogger:test_my_info_page.py:97 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/contactDetails/empNumber/7\nINFO     TestLogger:test_my_info_page.py:107 Page header: PIM\nINFO     TestLogger:test_my_info_page.py:112 ===== TC8 Passed for Contact Details =====\n\n&#34;}], &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Emergency Contacts-viewEmergencyContacts]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Emergency Contacts-viewEmergencyContacts]&#34;, &#34;duration&#34;: &#34;00:00:18&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Emergency Contacts-viewEmergencyContacts]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:18&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:28:48,227 - INFO - ===== TC8: Validating menu -&amp;gt; Emergency Contacts =====\n2026-04-05 00:28:52,620 - INFO - Clicking My Info menu\n2026-04-05 00:28:55,324 - INFO - Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\n2026-04-05 00:28:55,325 - INFO - Clicking submenu: Emergency Contacts\n2026-04-05 00:28:56,697 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmergencyContacts/empNumber/7\n2026-04-05 00:28:57,745 - INFO - Page header: PIM\n2026-04-05 00:28:57,745 - INFO - ===== TC8 Passed for Emergency Contacts =====\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_my_info_page.py:36 ===== TC8: Validating menu -&amp;gt; Emergency Contacts =====\nINFO     TestLogger:test_my_info_page.py:61 Clicking My Info menu\nINFO     TestLogger:test_my_info_page.py:74 Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\nINFO     TestLogger:test_my_info_page.py:82 Clicking submenu: Emergency Contacts\nINFO     TestLogger:test_my_info_page.py:97 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmergencyContacts/empNumber/7\nINFO     TestLogger:test_my_info_page.py:107 Page header: PIM\nINFO     TestLogger:test_my_info_page.py:112 ===== TC8 Passed for Emergency Contacts =====\n\n&#34;}], &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Dependents-viewDependents]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Dependents-viewDependents]&#34;, &#34;duration&#34;: &#34;00:00:20&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Dependents-viewDependents]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:20&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:29:07,590 - INFO - ===== TC8: Validating menu -&amp;gt; Dependents =====\n2026-04-05 00:29:12,587 - INFO - Clicking My Info menu\n2026-04-05 00:29:15,584 - INFO - Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\n2026-04-05 00:29:15,584 - INFO - Clicking submenu: Dependents\n2026-04-05 00:29:16,955 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDependents/empNumber/7\n2026-04-05 00:29:17,502 - INFO - Page header: PIM\n2026-04-05 00:29:17,502 - INFO - ===== TC8 Passed for Dependents =====\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_my_info_page.py:36 ===== TC8: Validating menu -&amp;gt; Dependents =====\nINFO     TestLogger:test_my_info_page.py:61 Clicking My Info menu\nINFO     TestLogger:test_my_info_page.py:74 Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\nINFO     TestLogger:test_my_info_page.py:82 Clicking submenu: Dependents\nINFO     TestLogger:test_my_info_page.py:97 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDependents/empNumber/7\nINFO     TestLogger:test_my_info_page.py:107 Page header: PIM\nINFO     TestLogger:test_my_info_page.py:112 ===== TC8 Passed for Dependents =====\n\n&#34;}], &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Immigration-viewImmigration]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Immigration-viewImmigration]&#34;, &#34;duration&#34;: &#34;00:00:17&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Immigration-viewImmigration]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:17&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:29:28,278 - INFO - ===== TC8: Validating menu -&amp;gt; Immigration =====\n2026-04-05 00:29:31,268 - INFO - Clicking My Info menu\n2026-04-05 00:29:33,170 - INFO - Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\n2026-04-05 00:29:33,171 - INFO - Clicking submenu: Immigration\n2026-04-05 00:29:33,847 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewImmigration/empNumber/7\n2026-04-05 00:29:34,385 - INFO - Page header: PIM\n2026-04-05 00:29:34,385 - INFO - ===== TC8 Passed for Immigration =====\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_my_info_page.py:36 ===== TC8: Validating menu -&amp;gt; Immigration =====\nINFO     TestLogger:test_my_info_page.py:61 Clicking My Info menu\nINFO     TestLogger:test_my_info_page.py:74 Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\nINFO     TestLogger:test_my_info_page.py:82 Clicking submenu: Immigration\nINFO     TestLogger:test_my_info_page.py:97 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewImmigration/empNumber/7\nINFO     TestLogger:test_my_info_page.py:107 Page header: PIM\nINFO     TestLogger:test_my_info_page.py:112 ===== TC8 Passed for Immigration =====\n\n&#34;}], &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Job-viewJobDetails]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Job-viewJobDetails]&#34;, &#34;duration&#34;: &#34;00:00:18&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Job-viewJobDetails]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:18&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:29:45,495 - INFO - ===== TC8: Validating menu -&amp;gt; Job =====\n2026-04-05 00:29:49,141 - INFO - Clicking My Info menu\n2026-04-05 00:29:51,135 - INFO - Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\n2026-04-05 00:29:51,135 - INFO - Clicking submenu: Job\n2026-04-05 00:29:51,822 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewJobDetails/empNumber/7\n2026-04-05 00:29:52,358 - INFO - Page header: PIM\n2026-04-05 00:29:52,358 - INFO - ===== TC8 Passed for Job =====\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_my_info_page.py:36 ===== TC8: Validating menu -&amp;gt; Job =====\nINFO     TestLogger:test_my_info_page.py:61 Clicking My Info menu\nINFO     TestLogger:test_my_info_page.py:74 Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\nINFO     TestLogger:test_my_info_page.py:82 Clicking submenu: Job\nINFO     TestLogger:test_my_info_page.py:97 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewJobDetails/empNumber/7\nINFO     TestLogger:test_my_info_page.py:107 Page header: PIM\nINFO     TestLogger:test_my_info_page.py:112 ===== TC8 Passed for Job =====\n\n&#34;}], &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Salary-viewSalaryList]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Salary-viewSalaryList]&#34;, &#34;duration&#34;: &#34;00:00:15&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Salary-viewSalaryList]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:15&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:30:01,799 - INFO - ===== TC8: Validating menu -&amp;gt; Salary =====\n2026-04-05 00:30:04,850 - INFO - Clicking My Info menu\n2026-04-05 00:30:06,503 - INFO - Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\n2026-04-05 00:30:06,504 - INFO - Clicking submenu: Salary\n2026-04-05 00:30:07,118 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewSalaryList/empNumber/7\n2026-04-05 00:30:07,657 - INFO - Page header: PIM\n2026-04-05 00:30:07,657 - INFO - ===== TC8 Passed for Salary =====\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_my_info_page.py:36 ===== TC8: Validating menu -&amp;gt; Salary =====\nINFO     TestLogger:test_my_info_page.py:61 Clicking My Info menu\nINFO     TestLogger:test_my_info_page.py:74 Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\nINFO     TestLogger:test_my_info_page.py:82 Clicking submenu: Salary\nINFO     TestLogger:test_my_info_page.py:97 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewSalaryList/empNumber/7\nINFO     TestLogger:test_my_info_page.py:107 Page header: PIM\nINFO     TestLogger:test_my_info_page.py:112 ===== TC8 Passed for Salary =====\n\n&#34;}], &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Report-to-viewReportToDetails]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Report-to-viewReportToDetails]&#34;, &#34;duration&#34;: &#34;00:00:16&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Report-to-viewReportToDetails]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:16&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:30:16,422 - INFO - ===== TC8: Validating menu -&amp;gt; Report-to =====\n2026-04-05 00:30:20,163 - INFO - Clicking My Info menu\n2026-04-05 00:30:22,073 - INFO - Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\n2026-04-05 00:30:22,073 - INFO - Clicking submenu: Report-to\n2026-04-05 00:30:22,796 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewReportToDetails/empNumber/7\n2026-04-05 00:30:23,334 - INFO - Page header: PIM\n2026-04-05 00:30:23,334 - INFO - ===== TC8 Passed for Report-to =====\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_my_info_page.py:36 ===== TC8: Validating menu -&amp;gt; Report-to =====\nINFO     TestLogger:test_my_info_page.py:61 Clicking My Info menu\nINFO     TestLogger:test_my_info_page.py:74 Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\nINFO     TestLogger:test_my_info_page.py:82 Clicking submenu: Report-to\nINFO     TestLogger:test_my_info_page.py:97 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewReportToDetails/empNumber/7\nINFO     TestLogger:test_my_info_page.py:107 Page header: PIM\nINFO     TestLogger:test_my_info_page.py:112 ===== TC8 Passed for Report-to =====\n\n&#34;}], &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Qualifications-viewQualifications]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Qualifications-viewQualifications]&#34;, &#34;duration&#34;: &#34;00:00:15&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Qualifications-viewQualifications]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:15&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:30:31,909 - INFO - ===== TC8: Validating menu -&amp;gt; Qualifications =====\n2026-04-05 00:30:34,771 - INFO - Clicking My Info menu\n2026-04-05 00:30:37,459 - INFO - Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\n2026-04-05 00:30:37,459 - INFO - Clicking submenu: Qualifications\n2026-04-05 00:30:38,184 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewQualifications/empNumber/7\n2026-04-05 00:30:38,720 - INFO - Page header: PIM\n2026-04-05 00:30:38,720 - INFO - ===== TC8 Passed for Qualifications =====\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_my_info_page.py:36 ===== TC8: Validating menu -&amp;gt; Qualifications =====\nINFO     TestLogger:test_my_info_page.py:61 Clicking My Info menu\nINFO     TestLogger:test_my_info_page.py:74 Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\nINFO     TestLogger:test_my_info_page.py:82 Clicking submenu: Qualifications\nINFO     TestLogger:test_my_info_page.py:97 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewQualifications/empNumber/7\nINFO     TestLogger:test_my_info_page.py:107 Page header: PIM\nINFO     TestLogger:test_my_info_page.py:112 ===== TC8 Passed for Qualifications =====\n\n&#34;}], &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Memberships-viewMemberships]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Memberships-viewMemberships]&#34;, &#34;duration&#34;: &#34;00:00:18&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_my_info_page.py::test_my_info_each_menu_navigation[Memberships-viewMemberships]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:18&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\n2026-04-05 00:30:50,388 - INFO - ===== TC8: Validating menu -&amp;gt; Memberships =====\n2026-04-05 00:30:53,329 - INFO - Clicking My Info menu\n2026-04-05 00:30:55,306 - INFO - Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\n2026-04-05 00:30:55,306 - INFO - Clicking submenu: Memberships\n2026-04-05 00:30:56,014 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewMemberships/empNumber/7\n2026-04-05 00:30:56,551 - INFO - Page header: PIM\n2026-04-05 00:30:56,551 - INFO - ===== TC8 Passed for Memberships =====\n\n------------------------------ Captured log call -------------------------------\nINFO     TestLogger:test_my_info_page.py:36 ===== TC8: Validating menu -&amp;gt; Memberships =====\nINFO     TestLogger:test_my_info_page.py:61 Clicking My Info menu\nINFO     TestLogger:test_my_info_page.py:74 Available submenus: [&amp;#x27;Personal Details&amp;#x27;, &amp;#x27;Contact Details&amp;#x27;, &amp;#x27;Emergency Contacts&amp;#x27;, &amp;#x27;Dependents&amp;#x27;, &amp;#x27;Immigration&amp;#x27;, &amp;#x27;Job&amp;#x27;, &amp;#x27;Salary&amp;#x27;, &amp;#x27;Report-to&amp;#x27;, &amp;#x27;Qualifications&amp;#x27;, &amp;#x27;Memberships&amp;#x27;]\nINFO     TestLogger:test_my_info_page.py:82 Clicking submenu: Memberships\nINFO     TestLogger:test_my_info_page.py:97 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewMemberships/empNumber/7\nINFO     TestLogger:test_my_info_page.py:107 Page header: PIM\nINFO     TestLogger:test_my_info_page.py:112 ===== TC8 Passed for Memberships =====\n\n&#34;}]}, &#34;renderCollapsed&#34;: [&#34;passed&#34;], &#34;initialSort&#34;: &#34;result&#34;, &#34;title&#34;: &#34;report.html&#34;}"></div>
+    <script>
+      (function(){function r(e,n,t){function o(i,f){if(!n[i]){if(!e[i]){var c="function"==typeof require&&require;if(!f&&c)return c(i,!0);if(u)return u(i,!0);var a=new Error("Cannot find module '"+i+"'");throw a.code="MODULE_NOT_FOUND",a}var p=n[i]={exports:{}};e[i][0].call(p.exports,function(r){var n=e[i][1][r];return o(n||r)},p,p.exports,r,e,n,t)}return n[i].exports}for(var u="function"==typeof require&&require,i=0;i<t.length;i++)o(t[i]);return o}return r})()({1:[function(require,module,exports){
+const { getCollapsedCategory, setCollapsedIds } = require('./storage.js')
+
+class DataManager {
+    setManager(data) {
+        const collapsedCategories = [...getCollapsedCategory(data.renderCollapsed)]
+        const collapsedIds = []
+        const tests = Object.values(data.tests).flat().map((test, index) => {
+            const collapsed = collapsedCategories.includes(test.result.toLowerCase())
+            const id = `test_${index}`
+            if (collapsed) {
+                collapsedIds.push(id)
+            }
+            return {
+                ...test,
+                id,
+                collapsed,
+            }
+        })
+        const dataBlob = { ...data, tests }
+        this.data = { ...dataBlob }
+        this.renderData = { ...dataBlob }
+        setCollapsedIds(collapsedIds)
+    }
+
+    get allData() {
+        return { ...this.data }
+    }
+
+    resetRender() {
+        this.renderData = { ...this.data }
+    }
+
+    setRender(data) {
+        this.renderData.tests = [...data]
+    }
+
+    toggleCollapsedItem(id) {
+        this.renderData.tests = this.renderData.tests.map((test) =>
+            test.id === id ? { ...test, collapsed: !test.collapsed } : test,
+        )
+    }
+
+    set allCollapsed(collapsed) {
+        this.renderData = { ...this.renderData, tests: [...this.renderData.tests.map((test) => (
+            { ...test, collapsed }
+        ))] }
+    }
+
+    get testSubset() {
+        return [...this.renderData.tests]
+    }
+
+    get environment() {
+        return this.renderData.environment
+    }
+
+    get initialSort() {
+        return this.data.initialSort
+    }
+}
+
+module.exports = {
+    manager: new DataManager(),
+}
+
+},{"./storage.js":8}],2:[function(require,module,exports){
+const mediaViewer = require('./mediaviewer.js')
+const templateEnvRow = document.getElementById('template_environment_row')
+const templateResult = document.getElementById('template_results-table__tbody')
+
+function htmlToElements(html) {
+    const temp = document.createElement('template')
+    temp.innerHTML = html
+    return temp.content.childNodes
+}
+
+const find = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return elem.querySelector(selector)
+}
+
+const findAll = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return [...elem.querySelectorAll(selector)]
+}
+
+const dom = {
+    getStaticRow: (key, value) => {
+        const envRow = templateEnvRow.content.cloneNode(true)
+        const isObj = typeof value === 'object' && value !== null
+        const values = isObj ? Object.keys(value).map((k) => `${k}: ${value[k]}`) : null
+
+        const valuesElement = htmlToElements(
+            values ? `<ul>${values.map((val) => `<li>${val}</li>`).join('')}<ul>` : `<div>${value}</div>`)[0]
+        const td = findAll('td', envRow)
+        td[0].textContent = key
+        td[1].appendChild(valuesElement)
+
+        return envRow
+    },
+    getResultTBody: ({ testId, id, log, extras, resultsTableRow, tableHtml, result, collapsed }) => {
+        const resultBody = templateResult.content.cloneNode(true)
+        resultBody.querySelector('tbody').classList.add(result.toLowerCase())
+        resultBody.querySelector('tbody').id = testId
+        resultBody.querySelector('.collapsible').dataset.id = id
+
+        resultsTableRow.forEach((html) => {
+            const t = document.createElement('template')
+            t.innerHTML = html
+            resultBody.querySelector('.collapsible').appendChild(t.content)
+        })
+
+        if (log) {
+            // Wrap lines starting with "E" with span.error to color those lines red
+            const wrappedLog = log.replace(/^E.*$/gm, (match) => `<span class="error">${match}</span>`)
+            resultBody.querySelector('.log').innerHTML = wrappedLog
+        } else {
+            resultBody.querySelector('.log').remove()
+        }
+
+        if (collapsed) {
+            resultBody.querySelector('.collapsible > td')?.classList.add('collapsed')
+            resultBody.querySelector('.extras-row').classList.add('hidden')
+        } else {
+            resultBody.querySelector('.collapsible > td')?.classList.remove('collapsed')
+        }
+
+        const media = []
+        extras?.forEach(({ name, format_type, content }) => {
+            if (['image', 'video'].includes(format_type)) {
+                media.push({ path: content, name, format_type })
+            }
+
+            if (format_type === 'html') {
+                resultBody.querySelector('.extraHTML').insertAdjacentHTML('beforeend', `<div>${content}</div>`)
+            }
+        })
+        mediaViewer.setup(resultBody, media)
+
+        // Add custom html from the pytest_html_results_table_html hook
+        tableHtml?.forEach((item) => {
+            resultBody.querySelector('td[class="extra"]').insertAdjacentHTML('beforeend', item)
+        })
+
+        return resultBody
+    },
+}
+
+module.exports = {
+    dom,
+    htmlToElements,
+    find,
+    findAll,
+}
+
+},{"./mediaviewer.js":6}],3:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const storageModule = require('./storage.js')
+
+const getFilteredSubSet = (filter) =>
+    manager.allData.tests.filter(({ result }) => filter.includes(result.toLowerCase()))
+
+const doInitFilter = () => {
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+}
+
+const doFilter = (type, show) => {
+    if (show) {
+        storageModule.showCategory(type)
+    } else {
+        storageModule.hideCategory(type)
+    }
+
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+
+    const sortColumn = storageModule.getSort()
+    doSort(sortColumn, true)
+}
+
+module.exports = {
+    doFilter,
+    doInitFilter,
+}
+
+},{"./datamanager.js":1,"./sort.js":7,"./storage.js":8}],4:[function(require,module,exports){
+const { redraw, bindEvents, renderStatic } = require('./main.js')
+const { doInitFilter } = require('./filter.js')
+const { doInitSort } = require('./sort.js')
+const { manager } = require('./datamanager.js')
+const data = JSON.parse(document.getElementById('data-container').dataset.jsonblob)
+
+function init() {
+    manager.setManager(data)
+    doInitFilter()
+    doInitSort()
+    renderStatic()
+    redraw()
+    bindEvents()
+}
+
+init()
+
+},{"./datamanager.js":1,"./filter.js":3,"./main.js":5,"./sort.js":7}],5:[function(require,module,exports){
+const { dom, find, findAll } = require('./dom.js')
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const { doFilter } = require('./filter.js')
+const {
+    getVisible,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    getSortDirection,
+    possibleFilters,
+} = require('./storage.js')
+
+const removeChildren = (node) => {
+    while (node.firstChild) {
+        node.removeChild(node.firstChild)
+    }
+}
+
+const renderStatic = () => {
+    const renderEnvironmentTable = () => {
+        const environment = manager.environment
+        const rows = Object.keys(environment).map((key) => dom.getStaticRow(key, environment[key]))
+        const table = document.getElementById('environment')
+        removeChildren(table)
+        rows.forEach((row) => table.appendChild(row))
+    }
+    renderEnvironmentTable()
+}
+
+const addItemToggleListener = (elem) => {
+    elem.addEventListener('click', ({ target }) => {
+        const id = target.parentElement.dataset.id
+        manager.toggleCollapsedItem(id)
+
+        const collapsedIds = getCollapsedIds()
+        if (collapsedIds.includes(id)) {
+            const updated = collapsedIds.filter((item) => item !== id)
+            setCollapsedIds(updated)
+        } else {
+            collapsedIds.push(id)
+            setCollapsedIds(collapsedIds)
+        }
+        redraw()
+    })
+}
+
+const renderContent = (tests) => {
+    const sortAttr = getSort(manager.initialSort)
+    const sortAsc = JSON.parse(getSortDirection())
+    const rows = tests.map(dom.getResultTBody)
+    const table = document.getElementById('results-table')
+    const tableHeader = document.getElementById('results-table-head')
+
+    const newTable = document.createElement('table')
+    newTable.id = 'results-table'
+
+    // remove all sorting classes and set the relevant
+    findAll('.sortable', tableHeader).forEach((elem) => elem.classList.remove('asc', 'desc'))
+    tableHeader.querySelector(`.sortable[data-column-type="${sortAttr}"]`)?.classList.add(sortAsc ? 'desc' : 'asc')
+    newTable.appendChild(tableHeader)
+
+    if (!rows.length) {
+        const emptyTable = document.getElementById('template_results-table__body--empty').content.cloneNode(true)
+        newTable.appendChild(emptyTable)
+    } else {
+        rows.forEach((row) => {
+            if (!!row) {
+                findAll('.collapsible td:not(.col-links', row).forEach(addItemToggleListener)
+                find('.logexpander', row).addEventListener('click',
+                    (evt) => evt.target.parentNode.classList.toggle('expanded'),
+                )
+                newTable.appendChild(row)
+            }
+        })
+    }
+
+    table.replaceWith(newTable)
+}
+
+const renderDerived = () => {
+    const currentFilter = getVisible()
+    possibleFilters.forEach((result) => {
+        const input = document.querySelector(`input[data-test-result="${result}"]`)
+        input.checked = currentFilter.includes(result)
+    })
+}
+
+const bindEvents = () => {
+    const filterColumn = (evt) => {
+        const { target: element } = evt
+        const { testResult } = element.dataset
+
+        doFilter(testResult, element.checked)
+        const collapsedIds = getCollapsedIds()
+        const updated = manager.renderData.tests.map((test) => {
+            return {
+                ...test,
+                collapsed: collapsedIds.includes(test.id),
+            }
+        })
+        manager.setRender(updated)
+        redraw()
+    }
+
+    const header = document.getElementById('environment-header')
+    header.addEventListener('click', () => {
+        const table = document.getElementById('environment')
+        table.classList.toggle('hidden')
+        header.classList.toggle('collapsed')
+    })
+
+    findAll('input[name="filter_checkbox"]').forEach((elem) => {
+        elem.addEventListener('click', filterColumn)
+    })
+
+    findAll('.sortable').forEach((elem) => {
+        elem.addEventListener('click', (evt) => {
+            const { target: element } = evt
+            const { columnType } = element.dataset
+            doSort(columnType)
+            redraw()
+        })
+    })
+
+    document.getElementById('show_all_details').addEventListener('click', () => {
+        manager.allCollapsed = false
+        setCollapsedIds([])
+        redraw()
+    })
+    document.getElementById('hide_all_details').addEventListener('click', () => {
+        manager.allCollapsed = true
+        const allIds = manager.renderData.tests.map((test) => test.id)
+        setCollapsedIds(allIds)
+        redraw()
+    })
+}
+
+const redraw = () => {
+    const { testSubset } = manager
+
+    renderContent(testSubset)
+    renderDerived()
+}
+
+module.exports = {
+    redraw,
+    bindEvents,
+    renderStatic,
+}
+
+},{"./datamanager.js":1,"./dom.js":2,"./filter.js":3,"./sort.js":7,"./storage.js":8}],6:[function(require,module,exports){
+class MediaViewer {
+    constructor(assets) {
+        this.assets = assets
+        this.index = 0
+    }
+
+    nextActive() {
+        this.index = this.index === this.assets.length - 1 ? 0 : this.index + 1
+        return [this.activeFile, this.index]
+    }
+
+    prevActive() {
+        this.index = this.index === 0 ? this.assets.length - 1 : this.index -1
+        return [this.activeFile, this.index]
+    }
+
+    get currentIndex() {
+        return this.index
+    }
+
+    get activeFile() {
+        return this.assets[this.index]
+    }
+}
+
+
+const setup = (resultBody, assets) => {
+    if (!assets.length) {
+        resultBody.querySelector('.media').classList.add('hidden')
+        return
+    }
+
+    const mediaViewer = new MediaViewer(assets)
+    const container = resultBody.querySelector('.media-container')
+    const leftArrow = resultBody.querySelector('.media-container__nav--left')
+    const rightArrow = resultBody.querySelector('.media-container__nav--right')
+    const mediaName = resultBody.querySelector('.media__name')
+    const counter = resultBody.querySelector('.media__counter')
+    const imageEl = resultBody.querySelector('img')
+    const sourceEl = resultBody.querySelector('source')
+    const videoEl = resultBody.querySelector('video')
+
+    const setImg = (media, index) => {
+        if (media?.format_type === 'image') {
+            imageEl.src = media.path
+
+            imageEl.classList.remove('hidden')
+            videoEl.classList.add('hidden')
+        } else if (media?.format_type === 'video') {
+            sourceEl.src = media.path
+
+            videoEl.classList.remove('hidden')
+            imageEl.classList.add('hidden')
+        }
+
+        mediaName.innerText = media?.name
+        counter.innerText = `${index + 1} / ${assets.length}`
+    }
+    setImg(mediaViewer.activeFile, mediaViewer.currentIndex)
+
+    const moveLeft = () => {
+        const [media, index] = mediaViewer.prevActive()
+        setImg(media, index)
+    }
+    const doRight = () => {
+        const [media, index] = mediaViewer.nextActive()
+        setImg(media, index)
+    }
+    const openImg = () => {
+        window.open(mediaViewer.activeFile.path, '_blank')
+    }
+    if (assets.length === 1) {
+        container.classList.add('media-container--fullscreen')
+    } else {
+        leftArrow.addEventListener('click', moveLeft)
+        rightArrow.addEventListener('click', doRight)
+    }
+    imageEl.addEventListener('click', openImg)
+}
+
+module.exports = {
+    setup,
+}
+
+},{}],7:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const storageModule = require('./storage.js')
+
+const genericSort = (list, key, ascending, customOrder) => {
+    let sorted
+    if (customOrder) {
+        sorted = list.sort((a, b) => {
+            const aValue = a.result.toLowerCase()
+            const bValue = b.result.toLowerCase()
+
+            const aIndex = customOrder.findIndex((item) => item.toLowerCase() === aValue)
+            const bIndex = customOrder.findIndex((item) => item.toLowerCase() === bValue)
+
+            // Compare the indices to determine the sort order
+            return aIndex - bIndex
+        })
+    } else {
+        sorted = list.sort((a, b) => a[key] === b[key] ? 0 : a[key] > b[key] ? 1 : -1)
+    }
+
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const durationSort = (list, ascending) => {
+    const parseDuration = (duration) => {
+        if (duration.includes(':')) {
+            // If it's in the format "HH:mm:ss"
+            const [hours, minutes, seconds] = duration.split(':').map(Number)
+            return (hours * 3600 + minutes * 60 + seconds) * 1000
+        } else {
+            // If it's in the format "nnn ms"
+            return parseInt(duration)
+        }
+    }
+    const sorted = list.sort((a, b) => parseDuration(a['duration']) - parseDuration(b['duration']))
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const doInitSort = () => {
+    const type = storageModule.getSort(manager.initialSort)
+    const ascending = storageModule.getSortDirection()
+    const list = manager.testSubset
+    const initialOrder = ['Error', 'Failed', 'Rerun', 'XFailed', 'XPassed', 'Skipped', 'Passed']
+
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    if (type?.toLowerCase() === 'original') {
+        manager.setRender(list)
+    } else {
+        let sortedList
+        switch (type) {
+        case 'duration':
+            sortedList = durationSort(list, ascending)
+            break
+        case 'result':
+            sortedList = genericSort(list, type, ascending, initialOrder)
+            break
+        default:
+            sortedList = genericSort(list, type, ascending)
+            break
+        }
+        manager.setRender(sortedList)
+    }
+}
+
+const doSort = (type, skipDirection) => {
+    const newSortType = storageModule.getSort(manager.initialSort) !== type
+    const currentAsc = storageModule.getSortDirection()
+    let ascending
+    if (skipDirection) {
+        ascending = currentAsc
+    } else {
+        ascending = newSortType ? false : !currentAsc
+    }
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    const list = manager.testSubset
+    const sortedList = type === 'duration' ? durationSort(list, ascending) : genericSort(list, type, ascending)
+    manager.setRender(sortedList)
+}
+
+module.exports = {
+    doInitSort,
+    doSort,
+}
+
+},{"./datamanager.js":1,"./storage.js":8}],8:[function(require,module,exports){
+const possibleFilters = [
+    'passed',
+    'skipped',
+    'failed',
+    'error',
+    'xfailed',
+    'xpassed',
+    'rerun',
+]
+
+const getVisible = () => {
+    const url = new URL(window.location.href)
+    const settings = new URLSearchParams(url.search).get('visible')
+    const lower = (item) => {
+        const lowerItem = item.toLowerCase()
+        if (possibleFilters.includes(lowerItem)) {
+            return lowerItem
+        }
+        return null
+    }
+    return settings === null ?
+        possibleFilters :
+        [...new Set(settings?.split(',').map(lower).filter((item) => item))]
+}
+
+const hideCategory = (categoryToHide) => {
+    const url = new URL(window.location.href)
+    const visibleParams = new URLSearchParams(url.search).get('visible')
+    const currentVisible = visibleParams ? visibleParams.split(',') : [...possibleFilters]
+    const settings = [...new Set(currentVisible)].filter((f) => f !== categoryToHide).join(',')
+
+    url.searchParams.set('visible', settings)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const showCategory = (categoryToShow) => {
+    if (typeof window === 'undefined') {
+        return
+    }
+    const url = new URL(window.location.href)
+    const currentVisible = new URLSearchParams(url.search).get('visible')?.split(',').filter(Boolean) ||
+        [...possibleFilters]
+    const settings = [...new Set([categoryToShow, ...currentVisible])]
+    const noFilter = possibleFilters.length === settings.length || !settings.length
+
+    noFilter ? url.searchParams.delete('visible') : url.searchParams.set('visible', settings.join(','))
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getSort = (initialSort) => {
+    const url = new URL(window.location.href)
+    let sort = new URLSearchParams(url.search).get('sort')
+    if (!sort) {
+        sort = initialSort || 'result'
+    }
+    return sort
+}
+
+const setSort = (type) => {
+    const url = new URL(window.location.href)
+    url.searchParams.set('sort', type)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getCollapsedCategory = (renderCollapsed) => {
+    let categories
+    if (typeof window !== 'undefined') {
+        const url = new URL(window.location.href)
+        const collapsedItems = new URLSearchParams(url.search).get('collapsed')
+        switch (true) {
+        case !renderCollapsed && collapsedItems === null:
+            categories = ['passed']
+            break
+        case collapsedItems?.length === 0 || /^["']{2}$/.test(collapsedItems):
+            categories = []
+            break
+        case /^all$/.test(collapsedItems) || collapsedItems === null && /^all$/.test(renderCollapsed):
+            categories = [...possibleFilters]
+            break
+        default:
+            categories = collapsedItems?.split(',').map((item) => item.toLowerCase()) || renderCollapsed
+            break
+        }
+    } else {
+        categories = []
+    }
+    return categories
+}
+
+const getSortDirection = () => JSON.parse(sessionStorage.getItem('sortAsc')) || false
+const setSortDirection = (ascending) => sessionStorage.setItem('sortAsc', ascending)
+
+const getCollapsedIds = () => JSON.parse(sessionStorage.getItem('collapsedIds')) || []
+const setCollapsedIds = (list) => sessionStorage.setItem('collapsedIds', JSON.stringify(list))
+
+module.exports = {
+    getVisible,
+    hideCategory,
+    showCategory,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    setSort,
+    getSortDirection,
+    setSortDirection,
+    getCollapsedCategory,
+    possibleFilters,
+}
+
+},{}]},{},[4]);
+    </script>
+  </footer>
+</html>

@@ -1,0 +1,18 @@
+[32mINFO    [0m TestLogger:test_menu.py:15 ===== Starting TC4: Validate Menu Items =====
+[32mINFO    [0m TestLogger:dashboard_page.py:123 Checking visibility of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:136 Checking clickability of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:123 Checking visibility of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:136 Checking clickability of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:123 Checking visibility of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:136 Checking clickability of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:123 Checking visibility of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:136 Checking clickability of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:123 Checking visibility of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:136 Checking clickability of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:123 Checking visibility of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:136 Checking clickability of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:123 Checking visibility of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:136 Checking clickability of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:123 Checking visibility of menu
+[32mINFO    [0m TestLogger:dashboard_page.py:136 Checking clickability of menu
+[32mINFO    [0m TestLogger:test_menu.py:70 All menu items are visible and clickable

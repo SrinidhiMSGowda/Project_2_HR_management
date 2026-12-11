@@ -1,0 +1,7 @@
+[32mINFO    [0m TestLogger:test_login.py:11 ===== Starting TC1: Login with multiple credentials =====
+[32mINFO    [0m TestLogger:test_login.py:25 Testing with Username: Admin | Password: admin123
+[32mINFO    [0m TestLogger:test_login.py:48 Valid login → Dashboard loaded successfully
+[32mINFO    [0m TestLogger:test_login.py:25 Testing with Username: wrong_user | Password: wrong123
+[32mINFO    [0m TestLogger:test_login.py:58 Invalid login → Stayed on login page
+[32mINFO    [0m TestLogger:test_login.py:25 Testing with Username: admin@guvi.in | Password: wrongpass
+[32mINFO    [0m TestLogger:test_login.py:58 Invalid login → Stayed on login page

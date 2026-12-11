@@ -1,0 +1,7 @@
+2026-04-05 00:49:27,938 - INFO - ===== TC8: Validating menu -> Immigration =====
+2026-04-05 00:49:31,052 - INFO - Clicking My Info menu
+2026-04-05 00:49:33,116 - INFO - Available submenus: ['Personal Details', 'Contact Details', 'Emergency Contacts', 'Dependents', 'Immigration', 'Job', 'Salary', 'Report-to', 'Qualifications', 'Memberships']
+2026-04-05 00:49:33,117 - INFO - Clicking submenu: Immigration
+2026-04-05 00:49:33,836 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewImmigration/empNumber/7
+2026-04-05 00:49:34,419 - INFO - Page header: PIM
+2026-04-05 00:49:34,420 - INFO - ===== TC8 Passed for Immigration =====

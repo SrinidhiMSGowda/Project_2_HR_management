@@ -1,0 +1,7 @@
+2026-04-05 00:50:18,507 - INFO - ===== TC8: Validating menu -> Report-to =====
+2026-04-05 00:50:21,631 - INFO - Clicking My Info menu
+2026-04-05 00:50:23,724 - INFO - Available submenus: ['Personal Details', 'Contact Details', 'Emergency Contacts', 'Dependents', 'Immigration', 'Job', 'Salary', 'Report-to', 'Qualifications', 'Memberships']
+2026-04-05 00:50:23,724 - INFO - Clicking submenu: Report-to
+2026-04-05 00:50:24,568 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewReportToDetails/empNumber/7
+2026-04-05 00:50:25,138 - INFO - Page header: PIM
+2026-04-05 00:50:25,139 - INFO - ===== TC8 Passed for Report-to =====

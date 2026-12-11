@@ -1,0 +1,14 @@
+2026-04-05 00:46:07,114 - INFO - ===== TEST STARTED =====
+2026-04-05 00:46:08,694 - INFO - Navigating to PIM
+2026-04-05 00:46:11,391 - INFO - Clicking Add Employee
+2026-04-05 00:46:12,640 - INFO - Entering employee details
+2026-04-05 00:46:13,568 - INFO - Saving employee
+2026-04-05 00:46:13,644 - INFO - Waiting for Personal Details page
+2026-04-05 00:46:19,964 - INFO - Clicking Add button
+2026-04-05 00:46:20,495 - INFO - Entering new username
+2026-04-05 00:46:21,132 - INFO - Entering password
+2026-04-05 00:46:21,235 - INFO - Entering confirm password
+2026-04-05 00:46:21,334 - INFO - Selecting user role
+2026-04-05 00:46:23,407 - INFO - Selecting user status
+2026-04-05 00:46:23,687 - INFO - Clicked Save - waiting for user creation
+2026-04-05 00:46:28,220 - INFO - New user created and login successful

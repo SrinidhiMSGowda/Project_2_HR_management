@@ -1,0 +1,4 @@
+[32mINFO    [0m TestLogger:test_admin.py:97 ===== TEST STARTED =====
+[32mINFO    [0m TestLogger:dashboard_page.py:109 Navigated to Admin page successfully
+[32mINFO    [0m TestLogger:admin_page.py:86 Entering new username
+[32mINFO    [0m TestLogger:admin_page.py:226 Clicked on Search button successfully

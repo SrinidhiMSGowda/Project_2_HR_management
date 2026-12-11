@@ -1,0 +1,7 @@
+2026-04-05 00:50:01,918 - INFO - ===== TC8: Validating menu -> Salary =====
+2026-04-05 00:50:04,971 - INFO - Clicking My Info menu
+2026-04-05 00:50:07,014 - INFO - Available submenus: ['Personal Details', 'Contact Details', 'Emergency Contacts', 'Dependents', 'Immigration', 'Job', 'Salary', 'Report-to', 'Qualifications', 'Memberships']
+2026-04-05 00:50:07,014 - INFO - Clicking submenu: Salary
+2026-04-05 00:50:07,756 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewSalaryList/empNumber/7
+2026-04-05 00:50:08,336 - INFO - Page header: PIM
+2026-04-05 00:50:08,337 - INFO - ===== TC8 Passed for Salary =====

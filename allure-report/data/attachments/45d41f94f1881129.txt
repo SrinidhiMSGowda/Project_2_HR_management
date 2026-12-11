@@ -1,0 +1,7 @@
+[32mINFO    [0m TestLogger:test_my_info_page.py:36 ===== TC8: Validating menu -> Memberships =====
+[32mINFO    [0m TestLogger:test_my_info_page.py:61 Clicking My Info menu
+[32mINFO    [0m TestLogger:test_my_info_page.py:74 Available submenus: ['Personal Details', 'Contact Details', 'Emergency Contacts', 'Dependents', 'Immigration', 'Job', 'Salary', 'Report-to', 'Qualifications', 'Memberships']
+[32mINFO    [0m TestLogger:test_my_info_page.py:82 Clicking submenu: Memberships
+[32mINFO    [0m TestLogger:test_my_info_page.py:97 Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewMemberships/empNumber/7
+[32mINFO    [0m TestLogger:test_my_info_page.py:107 Page header: PIM
+[32mINFO    [0m TestLogger:test_my_info_page.py:112 ===== TC8 Passed for Memberships =====

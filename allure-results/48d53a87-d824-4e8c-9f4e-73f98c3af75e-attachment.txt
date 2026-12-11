@@ -1,0 +1,7 @@
+2026-04-05 00:50:35,175 - INFO - ===== TC8: Validating menu -> Qualifications =====
+2026-04-05 00:50:38,342 - INFO - Clicking My Info menu
+2026-04-05 00:50:40,366 - INFO - Available submenus: ['Personal Details', 'Contact Details', 'Emergency Contacts', 'Dependents', 'Immigration', 'Job', 'Salary', 'Report-to', 'Qualifications', 'Memberships']
+2026-04-05 00:50:40,366 - INFO - Clicking submenu: Qualifications
+2026-04-05 00:50:41,207 - INFO - Current URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewQualifications/empNumber/7
+2026-04-05 00:50:41,781 - INFO - Page header: PIM
+2026-04-05 00:50:41,781 - INFO - ===== TC8 Passed for Qualifications =====
